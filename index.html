@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <title>Ebenezer International School | Pipeline Rumukwurusi, Port Harcourt</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-bg"></div>
+    <div class="preloader-content">
+      <div class="preloader-logo">
+        <div class="preloader-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2v-5"/></svg>
+        </div>
+        <span class="preloader-text">Ebenezer</span>
+      </div>
+      <div class="preloader-bar-track"><div class="preloader-bar" id="preloaderBar"></div></div>
+      <div class="preloader-info"><span>Initiating</span><span id="preloaderPct" class="preloader-pct">0%</span></div>
+    </div>
+  </div>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          23 Berry White St, Pipeline Ave, Rumukwurusi, Elelenwa 500102
+        </span>
+        <span class="topbar-item">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Mon–Sat: 7AM – 4PM
+        </span>
+      </div>
+      <div class="topbar-right">
+        <a href="#contact" class="topbar-link">Admissions Open</a>
+        <span class="topbar-sep">|</span>
+        <a href="tel:09033173219" class="topbar-phone">09033173219</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header id="navbar" class="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="navbar-brand" id="navBrand">
+        <div class="navbar-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2v-5"/></svg>
+        </div>
+        <div>
+          <div class="navbar-title">Ebenezer International</div>
+          <div class="navbar-sub">School • Port Harcourt</div>
+        </div>
+      </a>
+
+      <nav class="navbar-nav" id="mainNav">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#programs" class="nav-link" data-section="programs">Programs</a>
+        <a href="#admissions" class="nav-link" data-section="admissions">Admissions</a>
+        <a href="#facilities" class="nav-link" data-section="facilities">Facilities</a>
+        <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="navbar-actions">
+        <a href="tel:09033173219" class="btn btn-dark">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+        <a href="#admissions" class="btn btn-outline-green">Apply</a>
+      </div>
+
+      <button class="navbar-toggle" id="navToggle" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+      </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#programs" class="mobile-link">Programs</a>
+      <a href="#admissions" class="mobile-link">Admissions</a>
+      <a href="#facilities" class="mobile-link">Facilities</a>
+      <a href="#gallery" class="mobile-link">Gallery</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+      <div class="mobile-actions">
+        <a href="tel:09033173219" class="btn btn-dark btn-full">Call Now</a>
+        <a href="#admissions" class="btn btn-outline-green btn-full">Apply</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN SITE ==================== -->
+  <main id="mainSite">
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span>
+            Admissions Open for 2025/2026 Session
+          </div>
+          <h1 class="hero-heading">
+            Raising confident
+            <span class="gradient-text">leaders &amp; lifelong learners</span>
+          </h1>
+          <p class="hero-desc">Ebenezer International School, Pipeline Rumukwurusi, Port Harcourt — a nurturing general education school committed to academic excellence, character formation, and holistic development from Creche to Secondary.</p>
+          <div class="hero-btns">
+            <a href="#admissions" class="btn btn-green btn-lg">
+              Start Application <span class="arrow-slide">→</span>
+            </a>
+            <a href="#about" class="btn btn-white btn-lg">Explore School</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Years of Service</div></div>
+            <div class="stat"><div class="stat-num">1:15</div><div class="stat-label">Teacher Ratio</div></div>
+            <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Safe Campus</div></div>
+          </div>
+        </div>
+        <div class="reveal" data-delay="200">
+          <div class="hero-image-wrap">
+            <div class="hero-image-glow"></div>
+            <div class="hero-image-card">
+              <img src="https://images.pexels.com/photos/16086326/pexels-photo-16086326.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=1200&w=2000" alt="School building" class="hero-img">
+              <div class="hero-img-overlay">
+                <img src="https://images.pexels.com/photos/28593050/pexels-photo-28593050.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=200&w=200" alt="" class="hero-img-thumb">
+                <div class="hero-img-info">
+                  <div class="hero-img-title">Vibrant Learning Community</div>
+                  <div class="hero-img-addr">23 Berry White St, Pipeline Avenue</div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-floating-card">
+              <div class="floating-top"><span class="float-label">Open Hours</span><span class="pulse-dot"></span></div>
+              <div class="float-time">Mon – Sat: 7AM – 4PM</div>
+              <div class="float-status">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                Campus is Open
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+      <div class="container trust-inner">
+        <p class="trust-text">Trusted by parents across <span class="trust-highlight">Rumukwurusi • Elelenwa • Port Harcourt</span></p>
+        <div class="trust-tags">
+          <span>WAEC</span><span>NECO</span><span>BECE</span><span>JAMB Prep</span><span>British Blend</span><span>Character First</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container section-grid-2">
+        <div class="reveal">
+          <div class="section-label"><span class="label-line"></span> Our Story</div>
+          <h2 class="section-title">About Ebenezer International School</h2>
+          <p class="section-text">Located at 23 Berry White Street, Pipeline Avenue, Rumukwurusi, we are a general education school dedicated to raising well-rounded children who excel academically, morally, and socially. Our serene, secure campus in Elelenwa offers a supportive environment where every child is known, valued, and challenged.</p>
+          <p class="section-text">We blend the Nigerian National Curriculum with global best practices, emphasizing literacy, numeracy, science, ICT, and character education.</p>
+          <div class="about-cards">
+            <div class="about-card"><div class="about-card-title">Mission</div><div class="about-card-desc">To inspire young minds and shape future leaders through academic rigor and moral guidance.</div></div>
+            <div class="about-card"><div class="about-card-title">Vision</div><div class="about-card-desc">To be a leading school in Rivers State known for excellence, integrity, and innovation.</div></div>
+            <div class="about-card"><div class="about-card-title">Values</div><div class="about-card-desc">Faith • Discipline • Excellence • Respect • Service</div></div>
+            <div class="about-card"><div class="about-card-title">Motto</div><div class="about-card-desc">Knowledge, Character, Service</div></div>
+          </div>
+        </div>
+        <div class="reveal" data-delay="200">
+          <div class="about-images">
+            <img src="https://images.pexels.com/photos/34211747/pexels-photo-34211747.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=800" alt="Students" class="about-img-1">
+            <img src="https://images.pexels.com/photos/20333030/pexels-photo-20333030.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=800" alt="Pupils" class="about-img-2">
+            <img src="https://images.pexels.com/photos/25457343/pexels-photo-25457343.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=700&w=1200" alt="Outdoor" class="about-img-3">
+            <div class="about-badge-circle">
+              <div class="badge-num">100%</div>
+              <div class="badge-label">Pass Rate</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" class="section section-dark">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label section-label-light"><span class="label-line label-line-light"></span> Our Curriculum</div>
+          <h2 class="section-title text-white">Programs &amp; Levels</h2>
+          <p class="section-text text-slate-300 max-w-3xl">A complete learning journey from early years to secondary, designed to build strong foundations and prepare students for external examinations and life.</p>
+        </div>
+        <div class="programs-grid">
+          <div class="reveal" data-delay="0"><div class="program-card"><span class="program-age">1 – 3 years</span><h3 class="program-name">Creche &amp; Playgroup</h3><ul class="program-list"><li>Safe nurturing space</li><li>Sensory play</li><li>Early language</li></ul><span class="program-link">Learn more →</span></div></div>
+          <div class="reveal" data-delay="100"><div class="program-card"><span class="program-age">3 – 5 years</span><h3 class="program-name">Nursery</h3><ul class="program-list"><li>Phonics &amp; numeracy</li><li>Creative arts</li><li>Social skills</li></ul><span class="program-link">Learn more →</span></div></div>
+          <div class="reveal" data-delay="200"><div class="program-card"><span class="program-age">5 – 11 years</span><h3 class="program-name">Primary</h3><ul class="program-list"><li>Core subjects mastery</li><li>ICT &amp; science lab</li><li>Public speaking</li></ul><span class="program-link">Learn more →</span></div></div>
+          <div class="reveal" data-delay="300"><div class="program-card"><span class="program-age">11 – 16 years</span><h3 class="program-name">Secondary</h3><ul class="program-list"><li>WAEC/NECO/JAMB prep</li><li>Career guidance</li><li>Leadership &amp; clubs</li></ul><span class="program-link">Learn more →</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose -->
+    <section class="section">
+      <div class="container section-grid-2">
+        <div class="reveal">
+          <div class="section-label"><span class="label-line"></span> The Ebenezer Difference</div>
+          <h2 class="section-title">Why parents choose us</h2>
+          <div class="why-list">
+            <div class="why-item"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-title">Qualified &amp; Caring Teachers</div><div class="why-desc">Trained educators who blend academic expertise with genuine care for every child.</div></div></div>
+            <div class="why-item"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-title">Safe &amp; Serene Environment</div><div class="why-desc">Secure campus at Pipeline Avenue with controlled access and child-friendly facilities.</div></div></div>
+            <div class="why-item"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-title">Holistic Development</div><div class="why-desc">Academics, sports, music, arts, and moral instruction for balanced growth.</div></div></div>
+            <div class="why-item"><div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="why-title">Affordable Quality</div><div class="why-desc">Excellent education at competitive fees with flexible payment plans.</div></div></div>
+          </div>
+        </div>
+        <div class="reveal" data-delay="200">
+          <div class="why-image-wrap">
+            <img src="https://images.pexels.com/photos/27769510/pexels-photo-27769510.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=900&w=1200" alt="Lecture" class="why-img">
+            <div class="why-testimonial">
+              <div class="testimonial-label">Parent Testimonial</div>
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">"My children love school now. The teachers are patient and the environment is very conducive for learning."</p>
+              <div class="testimonial-author"><div class="author-avatar">O</div><div><strong>Mrs. O.</strong><br><span class="text-muted">Rumukwurusi Parent</span></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Facilities -->
+    <section id="facilities" class="section section-gray">
+      <div class="container">
+        <div class="reveal text-center">
+          <h2 class="section-title">Campus Facilities</h2>
+          <p class="section-text" style="margin:1rem auto 0;max-width:600px;">Everything your child needs to learn, play, and grow in a secure environment.</p>
+        </div>
+        <div class="facilities-grid">
+          <div class="reveal" data-delay="0"><div class="facility-card"><div class="facility-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></div><div class="facility-title">Modern Classrooms</div><div class="facility-desc">Spacious, well-ventilated classes with interactive boards.</div></div></div>
+          <div class="reveal" data-delay="100"><div class="facility-card"><div class="facility-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></div><div class="facility-title">Science &amp; ICT Lab</div><div class="facility-desc">Hands-on experiments and computer literacy from primary.</div></div></div>
+          <div class="reveal" data-delay="200"><div class="facility-card"><div class="facility-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></div><div class="facility-title">Library</div><div class="facility-desc">Rich collection of books to cultivate reading culture.</div></div></div>
+          <div class="reveal" data-delay="300"><div class="facility-card"><div class="facility-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></div><div class="facility-title">Playground</div><div class="facility-desc">Safe outdoor play equipment for physical development.</div></div></div>
+          <div class="reveal" data-delay="400"><div class="facility-card"><div class="facility-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></div><div class="facility-title">School Bus Service</div><div class="facility-desc">Convenient pickup across Elelenwa and environs.</div></div></div>
+          <div class="reveal" data-delay="500"><div class="facility-card"><div class="facility-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/></svg></div><div class="facility-title">24/7 Security</div><div class="facility-desc">Gated premises with trained security personnel.</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admissions -->
+    <section id="admissions" class="section">
+      <div class="container section-grid-2">
+        <div class="reveal">
+          <h2 class="section-title">Join Our Family</h2>
+          <p class="section-text">Admission is open for Creche, Nursery, Primary and Secondary classes. Our process is simple and parent-friendly.</p>
+          <div class="steps">
+            <div class="step"><div class="step-num">01</div><div><div class="step-title">Enquiry &amp; Visit</div><div class="step-desc">Call or visit us at 23 Berry White Street. Tour our facilities.</div></div></div>
+            <div class="step"><div class="step-num">02</div><div><div class="step-title">Application Form</div><div class="step-desc">Complete the admission form and submit required documents.</div></div></div>
+            <div class="step"><div class="step-num">03</div><div><div class="step-title">Assessment</div><div class="step-desc">Age-appropriate entrance assessment/interview.</div></div></div>
+            <div class="step"><div class="step-num">04</div><div><div class="step-title">Admission Offer</div><div class="step-desc">Receive offer letter and complete enrollment.</div></div></div>
+          </div>
+          <div class="docs-box">
+            <div class="docs-title"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg> Documents Required</div>
+            <div class="docs-grid"><span>Birth Certificate</span><span>Previous school report</span><span>2 Passport photographs</span><span>Medical fitness report</span></div>
+          </div>
+        </div>
+        <div class="reveal" data-delay="200">
+          <div class="form-card">
+            <h3 class="form-title">Request Admission Info</h3>
+            <p class="form-subtitle">Fill the form and we'll contact you via WhatsApp.</p>
+            <form id="admissionForm">
+              <div class="form-row">
+                <div class="form-group"><label>Parent Name</label><input name="parentName" required></div>
+                <div class="form-group"><label>Phone Number</label><input name="phone" required></div>
+              </div>
+              <div class="form-group"><label>Email Address</label><input name="email" type="email" required></div>
+              <div class="form-group"><label>Class of Interest</label><select name="cls" required><option value="">Select Class</option><option>Creche</option><option>Nursery</option><option>Primary</option><option>JSS 1-3</option><option>SSS 1-3</option></select></div>
+              <div class="form-group"><label>Message (Optional)</label><textarea name="message" rows="3"></textarea></div>
+              <button type="submit" class="btn btn-green btn-full btn-lg">Submit via WhatsApp →</button>
+              <p class="form-note">🔒 Securely opens WhatsApp</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section section-gray">
+      <div class="container">
+        <div class="reveal">
+          <div class="gallery-header">
+            <div><h2 class="section-title">Life at Ebenezer</h2><p class="section-text" style="margin-top:0.5rem;max-width:500px;">Moments of learning, friendship, and growth captured across our campus.</p></div>
+            <a href="#admissions" class="gallery-cta">Join Us →</a>
+          </div>
+        </div>
+        <div class="gallery-grid">
+          <div class="reveal" data-delay="0"><div class="gallery-item"><img src="https://images.pexels.com/photos/34211747/pexels-photo-34211747.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=800" alt="Gallery"></div></div>
+          <div class="reveal" data-delay="100"><div class="gallery-item"><img src="https://images.pexels.com/photos/20333030/pexels-photo-20333030.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=800" alt="Gallery"></div></div>
+          <div class="reveal" data-delay="200"><div class="gallery-item"><img src="https://images.pexels.com/photos/28593050/pexels-photo-28593050.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=800" alt="Gallery"></div></div>
+          <div class="reveal gallery-wide" data-delay="300"><div class="gallery-item"><img src="https://images.pexels.com/photos/25457343/pexels-photo-25457343.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=1200" alt="Gallery"></div></div>
+          <div class="reveal" data-delay="400"><div class="gallery-item"><img src="https://images.pexels.com/photos/27769510/pexels-photo-27769510.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=800" alt="Gallery"></div></div>
+          <div class="reveal" data-delay="500"><div class="gallery-item"><img src="https://images.pexels.com/photos/16086326/pexels-photo-16086326.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=600&w=1200" alt="Gallery"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <h2 class="section-title">Visit Us</h2>
+          <p class="section-text">We'd love to welcome you to our campus. Come see our classrooms, meet our teachers, and experience the Ebenezer difference.</p>
+          <div class="contact-items">
+            <div class="contact-item"><div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="contact-title">Address</div><div class="contact-desc">23 Berry White Street, Pipeline Avenue, Rumukwurusi, Elelenwa 500102, Rivers State, Nigeria</div><div class="plus-code">Plus Code: V3C5+HR Elelenwa</div></div></div>
+            <div class="contact-item"><div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><div class="contact-title">School Hours</div><div class="contact-desc">Monday – Saturday: 7:00 AM – 4:00 PM<br>Office: 8:00 AM – 4:00 PM</div></div></div>
+            <div class="contact-item"><div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="contact-title">Contact</div><div class="contact-desc">Phone: <a href="tel:09033173219" class="phone-link">09033173219</a><br>Email: admissions@ebenezerinternationalschool.ng</div></div></div>
+          </div>
+          <div class="contact-btns">
+            <a href="https://maps.google.com/?q=23+Berry+White+Street+Pipeline+Avenue+Rumukwurusi" target="_blank" class="btn btn-dark btn-lg">Open in Maps →</a>
+            <a href="#admissions" class="btn btn-white btn-lg">Book a Tour</a>
+          </div>
+        </div>
+        <div class="reveal" data-delay="200">
+          <div class="map-wrap">
+            <iframe title="School Location" src="https://www.google.com/maps?q=4.8747483,7.0525685&z=16&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== EXAMS PAGE ==================== -->
+  <div id="examsPage" class="exams-page hidden">
+    <header class="exams-header">
+      <div class="container exams-header-inner">
+        <button id="examsBack" class="btn-back" aria-label="Go back">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div><div class="exams-header-title">Exam Registration &amp; Prep</div><div class="exams-header-sub">Ebenezer International School</div></div>
+      </div>
+    </header>
+    <div class="container exams-body">
+      <div class="reveal">
+        <div class="exams-hero">
+          <div class="exams-hero-text">
+            <span class="exams-badge">2025/2026 Registration Open</span>
+            <h1>Register for External Exams at Ebenezer</h1>
+            <p>We are an approved registration and preparatory centre. Get expert guidance, accurate registration, and intensive tutorials to secure excellent results.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal" data-delay="200">
+        <h2 class="exams-section-title">Senior Secondary &amp; UTME</h2>
+        <div class="exams-cards-3">
+          <div class="exam-card"><span class="exam-card-tag">JAMB UTME</span><h3>JAMB UTME Registration</h3><p>Complete profile creation, e-PIN purchase, and accurate subject combination advisory.</p><ul><li><span></span>NIN linkage support</li><li><span></span>Mock exam training</li><li><span></span>Post-UTME prep</li></ul></div>
+          <div class="exam-card"><span class="exam-card-tag">WAEC SSCE</span><h3>WAEC SSCE Registration</h3><p>School candidate registration with full practical and theory preparation.</p><ul><li><span></span>WAEC syllabus coverage</li><li><span></span>Practical sessions</li><li><span></span>Past questions drill</li></ul></div>
+          <div class="exam-card"><span class="exam-card-tag">NECO SSCE</span><h3>NECO SSCE Registration</h3><p>Seamless registration and focused revision classes for guaranteed success.</p><ul><li><span></span>Intensive tutorials</li><li><span></span>CBT practice</li><li><span></span>Moral &amp; exam ethics</li></ul></div>
+        </div>
+      </div>
+
+      <div class="reveal" data-delay="300">
+        <h2 class="exams-section-title">Basic Education &amp; Primary</h2>
+        <div class="exams-cards-2">
+          <div class="exam-card exam-card-alt"><span class="exam-card-tag tag-indigo">Junior WAEC (BECE)</span><h3>Junior WAEC (BECE)</h3><p>Basic Education Certificate Examination registration and tutorials.</p><ul class="indigo"><li><span></span>JSS3 Syllabus mastery</li><li><span></span>Pre-vocational studies</li><li><span></span>Past question revisions</li></ul></div>
+          <div class="exam-card exam-card-alt"><span class="exam-card-tag tag-indigo">Common Entrance</span><h3>Common Entrance (NCEE)</h3><p>National Common Entrance Examination prep for primary 5 &amp; 6 pupils.</p><ul class="indigo"><li><span></span>Quantitative reasoning</li><li><span></span>Verbal aptitude</li><li><span></span>Mock entrance exams</li></ul></div>
+        </div>
+      </div>
+
+      <div class="reveal exams-bottom" data-delay="400">
+        <div class="exams-steps-card">
+          <h2>How to Register</h2>
+          <ol>
+            <li><div class="step-circle">1</div><div><strong>Visit School</strong><br><span>Come to 23 Berry White Street, Pipeline Avenue, Rumukwurusi with your NIN and passport photograph.</span></div></li>
+            <li><div class="step-circle">2</div><div><strong>Documentation</strong><br><span>Our exam officer will capture your details and create your profile.</span></div></li>
+            <li><div class="step-circle">3</div><div><strong>Payment</strong><br><span>Pay registration fee at the bursary and collect receipt.</span></div></li>
+            <li><div class="step-circle">4</div><div><strong>Biometrics &amp; Completion</strong><br><span>Complete biometric capture and get your registration slip.</span></div></li>
+          </ol>
+          <div class="exams-docs">
+            <div class="exams-docs-title">📋 Required Documents</div>
+            <div class="exams-docs-grid"><span>NIN Slip</span><span>Birth Certificate</span><span>Passport Photo</span><span>Previous Result</span></div>
+          </div>
+        </div>
+        <div class="exams-help-card">
+          <div class="help-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+          <h3>Need Help?</h3>
+          <p>Chat with our exams officer directly on WhatsApp for instant guidance on registration dates, fees, and tutorial schedules.</p>
+          <a href="https://wa.me/2349033173219?text=Hello%2C%20I%20want%20to%20register%20for%20exams%20(JAMB%2FWAEC%2FNECO%2FBECE%2FNCEE)%20at%20Ebenezer%20International%20School." target="_blank" class="btn btn-green btn-lg btn-full">📱 Message on WhatsApp</a>
+          <div class="help-call">
+            <div class="help-call-label">Or Call Directly</div>
+            <a href="tel:09033173219" class="help-phone">09033173219</a>
+            <div class="help-hours">Mon – Sat, 8:00 AM – 4:00 PM</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <div class="navbar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2v-5"/></svg></div>
+            <div><div class="footer-brand-name">Ebenezer International School</div><div class="footer-brand-sub">Pipeline Rumukwurusi</div></div>
+          </a>
+          <p class="footer-desc">A general education school nurturing excellence, character, and leadership in Port Harcourt. Knowledge, Character, Service.</p>
+        </div>
+        <div>
+          <div class="footer-heading">Quick Links</div>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+            <li><a href="#facilities">Facilities</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-heading">Contact Info</div>
+          <ul class="footer-contact">
+            <li>23 Berry White Street, Pipeline Avenue, Rumukwurusi</li>
+            <li>Mon – Sat: 7AM – 4PM</li>
+            <li><a href="tel:09033173219" class="footer-phone">09033173219</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span id="year"></span> Ebenezer International School. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Ad Popup -->
+  <div id="adPopup" class="ad-popup">
+    <div class="ad-card">
+      <button id="adClose" class="ad-close" aria-label="Close">✕</button>
+      <div class="ad-content" id="adContent">
+        <span class="ad-tag" id="adTag">Senior Exams</span>
+        <h4 class="ad-title" id="adTitle">JAMB • WAEC • NECO Registration</h4>
+        <p class="ad-desc" id="adDesc">Register and prepare with us. Expert tutors, accurate registration, guaranteed support.</p>
+      </div>
+      <button id="adBtn" class="btn btn-green btn-full">Learn How to Register →</button>
+      <div class="ad-progress-track"><div class="ad-progress-bar" id="adProgress"></div></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
